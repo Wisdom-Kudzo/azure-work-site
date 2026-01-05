@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Azure Works | Lottery Operations & Digital Automation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero" id="top">
+        <div class="hero__overlay"></div>
+        <nav class="nav">
+            <div class="nav__brand">Azure Works</div>
+            <button class="nav__toggle" aria-controls="nav-menu" aria-expanded="false">☰</button>
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero__content">
+            <h1>Trustworthy Lottery Operations & Digital Automation</h1>
+            <p>Azure Works helps lottery managers automate draws, publish verified results, and engage audiences across social platforms.</p>
+            <a class="btn" href="#contact">Request A Call</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="section" id="about">
+            <div class="container">
+                <h2>Who We Are</h2>
+                <p>
+                    Azure Works, founded by <strong>Wisdo Azure</strong>, delivers modern technology solutions for regulated lottery operations.
+                    We build secure tooling that keeps your draw schedule on track, validates winning numbers, and shares results instantly with players.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section--alt" id="services">
+            <div class="container">
+                <h2>What We Deliver</h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Lottery Management Platform</h3>
+                        <p>Schedule draws, track results, and assign responsibilities to trusted managers with audit-ready records.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Automated Notifications</h3>
+                        <p>Send reminders via email, SMS, or social channels so managers never miss the deadline to publish verified winning numbers.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Social Media Publishing</h3>
+                        <p>Share results to Facebook, Instagram, Twitter/X, WhatsApp, and Telegram with brand-approved templates in seconds.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="credentials">
+            <div class="container">
+                <h2>Why Regulators Trust Azure Works</h2>
+                <ul class="list">
+                    <li>Data privacy-first engineering with secure credential storage and access logs.</li>
+                    <li>Automated validation to ensure winning numbers never match machine numbers.</li>
+                    <li>Enterprise-grade infrastructure ready for third-party audits and compliance reviews.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section section--alt" id="contact">
+            <div class="container contact">
+                <div>
+                    <h2>Contact Azure Works</h2>
+                    <p>Share a brief note about your lottery operation and we will reach out within one business day.</p>
+                    <ul class="list">
+                        <li><strong>Phone:</strong> <a href="tel:+233505048073">+233 50 504 8073</a></li>
+                        <li><strong>Email:</strong> <a href="mailto:wisdomkudzo939@gmail.com">wisdomkudzo939@gmail.com</a></li>
+                        <li><strong>Location:</strong> Accra, Ghana</li>
+                    </ul>
+                </div>
+                <form class="contact__form" id="contact-form">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" placeholder="Your full name" required>
+
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+                    <label for="message">How can we help?</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell us about your project" required></textarea>
+
+                    <button class="btn" type="submit">Send Message</button>
+                    <p class="form__feedback" id="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Azure Works. All rights reserved.</p>
+            <a class="to-top" href="#top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
